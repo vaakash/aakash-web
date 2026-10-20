@@ -51,6 +51,7 @@ The shortcode parameters supported can be also referred in `Settings` -> `Super 
 | thumbnail_size | The size of the thumbnail including the units. Example: 64px, 10% | 64px |
 | thumbnail_force | Pick the thumbnail from page (feed URL) directly | no | no - No, when_absent - When absent in feed item, always - Always |
 | thumbnail_default | The URL of the default thumbnail image if not present. Leave empty to not display any thumbnail. |
+| thumbnail_proxy | Serve thumbnail images through proxy server | 0 | 0 - Disable proxy, 1 - Enable proxy |
 | no_feed_text | Text to display when there are no feed items | No items |
 | filter_type | Type of keyword filtering for the RSS feed items | no_filter | no_filter - No filtering, show - Show items based on filter, hide - Hide items based on filter |
 | filter_name | The name of the filter created | |

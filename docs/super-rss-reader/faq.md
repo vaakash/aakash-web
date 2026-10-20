@@ -34,6 +34,10 @@ A: Thumbnails will be displayed in the feed item if the feed item has it. Below 
 
 Please ensure if your feed has an image in any of the above available format.
 
+### Q: How can I load a feed image if it is blocked by the RSS feed source?
+
+A: If the RSS feed source blocks its images from loading on your site, enable **Proxy thumbnail images** in the widget settings under the **Content** tab. This option loads thumbnail images through the ServeProxy service.
+
 ### Q: How to make custom CSS styling to the feed like changing colors, width etc. ?
 
 A: You can use below CSS classes to control and make custom styling as needed.

@@ -5,6 +5,10 @@ taxonomy:
     doc_category: wordpress-plugins
 ---
 
+### 5.6
+* New: Option to serve thumbnail images through Serveproxy.
+* Fix: Support for WordPress 7.1.
+
 ### 5.5
 * New: Option to set thumbnail crop position for feed thumbnail images.
 * Fix: Support for WordPress 7.0.

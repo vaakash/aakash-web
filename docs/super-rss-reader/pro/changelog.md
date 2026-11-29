@@ -5,6 +5,10 @@ taxonomy:
     doc_category: wordpress-plugins
 ---
 
+### 5.7
+* New: Minor admin widget style enhancements.
+* Fix: Support for WordPress 7.2.
+
 ### 5.6
 * New: Option to serve thumbnail images through Serveproxy.
 * Fix: Support for WordPress 7.1.

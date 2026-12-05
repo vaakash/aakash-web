@@ -5,6 +5,11 @@ taxonomy:
     doc_category: wordpress-plugins
 ---
 
+### 8.1
+* Fix: Migrated references of twitter.com to x.com
+* Fix: Updated PHP compatibility.
+* Fix: Support for WordPress 7.2
+
 ### 8.0
 * Fix: Removed legacy and discontinued share services: Digg, Mix, Renren, Delicious, and Skype.
 * Fix: Removed Google, Pocket, and Yahoo! Mail icons.

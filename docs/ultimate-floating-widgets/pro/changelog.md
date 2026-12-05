@@ -5,6 +5,11 @@ taxonomy:
     doc_category: wordpress-plugins
 ---
 
+### 3.2
+* Fix: Handle location rules exception.
+* Fix: Updated fontawesome to the latest version.
+* Fix: Support for WordPress 7.2.
+
 ### 3.1
 
 * PRO: New location rules to target WooCommerce pages.

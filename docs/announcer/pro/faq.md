@@ -43,6 +43,13 @@ A: Yes, both date and timer can be selected in the countdown timer. The date and
 
 A: Yes, there is full control to set any text as needed. You can even hide the text or change it's position. See [countdown timer](./countdown-timer.md) page for the options provided.
 
+### Q: Can I schedule one announcement for multiple periods?
+
+A: Yes. Select Schedule, set the first From and To period, then click Add date range to add more. Choose a timezone for all ranges. The announcement appears when any one of the ranges is active.
+
+### Q: Do date ranges repeat automatically?
+A: No. Each range is a specific one-time period. For recurring events or promotions, add a separate date range for each occurrence.
+
 ### Haven't got the plugin yet ?
 
 If you haven't downloaded the plugin yet, please visit the plugin homepage to purchase and download the plugin using the link below.

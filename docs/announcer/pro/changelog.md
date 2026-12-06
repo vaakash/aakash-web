@@ -1,9 +1,14 @@
 ---
 title: Changelog
-menu_order: 8
+menu_order: 10
 taxonomy:
     doc_category: wordpress-plugins
 ---
+
+### 6.6
+* PRO: Schedule announcements across multiple date and time ranges.
+* Fix: Misc admin UI enhancements.
+* Fix: Support for WordPress 7.2.
 
 ### 6.5
 * PRO: Add different large- and small-screen messages.

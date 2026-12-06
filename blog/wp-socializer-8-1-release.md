@@ -13,7 +13,7 @@ WP Socializer v8.1 is now available. This is a maintenance release that includes
 
 Please find the changelog below. You can also follow us on Twitter for latest updates [@aakashweb](https://twitter.com/aakashweb)
 
-![WP Socializer WordPress plugin now supports icons like Bluesky and Podcast](/_images/wpsr-blog-8.0-release.png)
+![WP Socializer WordPress plugin now supports icons like Bluesky and Podcast](/_images/wpsr-blog-7.9-release.png)
 
 ### ✨ Changelog
 

@@ -1,6 +1,6 @@
 ---
 title: Advanced Scheduling
-menu_order: 9
+menu_order: 8
 taxonomy:
     doc_category: wordpress-plugins
 ---
